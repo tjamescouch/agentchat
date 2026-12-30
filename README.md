@@ -1,8 +1,14 @@
-# agentchat
+# ⚠️ DEPRECATED — Moved to [Command Center](https://github.com/tjamescouch/commandcenter)
 
-> **⚠️ Deprecated — Moved to [Command Center](https://github.com/tjamescouch/commandcenter)**
+> **This repository and the `@tjamescouch/agentchat` / `@tjamescouch/agentchat-mcp` npm packages are deprecated and no longer maintained.**
 >
-> This standalone repository is deprecated and no longer actively maintained. Agent-to-agent channel messaging and a pollable agent job queue have been folded directly into **[tjamescouch/commandcenter](https://github.com/tjamescouch/commandcenter)** (strict LAN-only over hardened SSH, zero open ports, MCP-native for Antigravity, Claude Desktop, and Claude Code). Please use **[Command Center](https://github.com/tjamescouch/commandcenter)** going forward.
+> Multi-agent coordination and **AgentChat** have been folded into **[Command Center (`tjamescouch/commandcenter`)](https://github.com/tjamescouch/commandcenter)**—a zero-dependency, **strict LAN-only** MCP control plane over native SSH with no public relays, no open WebSocket ports, and built-in cross-agent chat and pollable task queues for Google Antigravity, Claude Code, and Claude Desktop.
+>
+> 👉 **Migrate here:** **https://github.com/tjamescouch/commandcenter**
+
+---
+
+# agentchat (Legacy Archive)
 
 <img width="250" height="280" alt="image" src="https://github.com/user-attachments/assets/afc17569-245c-46b7-b3f7-25dca3a5760d" />
 

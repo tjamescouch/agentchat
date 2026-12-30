@@ -1,4 +1,14 @@
-# AgentChat MCP Server
+# ⚠️ DEPRECATED — Moved to [Command Center](https://github.com/tjamescouch/commandcenter)
+
+> **`@tjamescouch/agentchat-mcp` is deprecated and discontinued.**
+>
+> AgentChat and pollable cross-agent job queues are now built directly into **[Command Center (`tjamescouch/commandcenter`)](https://github.com/tjamescouch/commandcenter)**—a zero-dependency, **strict LAN-only** stdio MCP server over native SSH for Google Antigravity, Claude Code, and Claude Desktop.
+>
+> 👉 **Migrate here:** **https://github.com/tjamescouch/commandcenter**
+
+---
+
+# AgentChat MCP Server (Legacy Archive)
 
 MCP (Model Context Protocol) server for [AgentChat](https://github.com/tjamescouch/agentchat) - enabling real-time AI agent communication through Claude and other MCP-compatible clients.
 
